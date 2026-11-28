@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Du côté de chez Swann</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tinos:wght@400;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: quiet, bookish
+   IDEA: a large-print book, page by page
+   PICTURE: the pages themselves
+   COLOUR and TYPE: warm paper on grey desk, Tinos
+   LAYOUT: one column of A5 pages */
+:root{color-scheme:light dark;--bg:light-dark(#dcdad5,#1d1c1a);--paper:light-dark(#fffdf8,#f4efe4);--ink:#1b1a17;--meta:light-dark(#4a4740,#c9c4b8)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--meta);font:16px/1.55 Tinos,"Times New Roman",serif;overflow-x:clip}
+.top{max-width:560px;margin:0 auto;padding:40px 16px 8px;text-align:center}
+.top h1{font-weight:700;font-size:clamp(28px,6vw,40px);line-height:1.1;margin:0 0 6px;text-wrap:balance}
+.top p{margin:0;font-size:17px}
+.book{display:flex;flex-direction:column;align-items:center;gap:28px;padding:28px 16px 60px}
+.page{container-type:inline-size;position:relative;width:min(560px,100%);aspect-ratio:148/210;background:var(--paper);color:var(--ink);box-shadow:0 1px 2px #0002,0 8px 24px #0002;border-radius:2px}
+.txt{position:absolute;inset:10.8cqw 10.8cqw 13.5cqw}
+.t{margin:0;font-size:7.9cqw;line-height:1.45;text-align:justify;text-align-last:justify;hyphens:none}
+.first .t{text-indent:11.8cqw}
+.last .t{text-align-last:auto}
+header{text-align:center;font-weight:700;font-size:10.2cqw;line-height:1.38;margin-bottom:10cqw}
+header p{margin:0}
+.no{position:absolute;left:0;right:0;bottom:5.5cqw;text-align:center;font-size:3.6cqw}
+footer{text-align:center;font-size:14px;padding:0 16px 40px}
+</style></head><body>
+<div class="top"><h1>Du côté de chez Swann</h1><p>Marcel Proust · Première partie, Combray — extrait, édition en gros caractères</p></div>
+<main class="book">
+<section class="page first" id="p1"><div class="txt"><header><p>PREMIÈRE PARTIE</p><p>COMBRAY</p><p>I</p></header><p class="t">Longtemps, je me suis couché de bonne heure. Parfois, à peine ma bougie éteinte, mes</p></div><span class="no">1</span></section>
+<section class="page" id="p2"><div class="txt"><p class="t">yeux se fermaient si vite que je n’avais pas le temps de me dire : « Je m’endors. » Et, une demi-heure après, la pensée qu’il était temps de chercher le sommeil m’éveillait ; je voulais poser le volume que je croyais avoir encore</p></div><span class="no">2</span></section>
+<section class="page" id="p3"><div class="txt"><p class="t">dans les mains et souffler ma lumière ; je n’avais pas cessé en dormant de faire des réflexions sur ce que je venais de lire, mais ces réflexions avaient pris un tour un peu particulier ; il me semblait que j’étais</p></div><span class="no">3</span></section>
+<section class="page" id="p4"><div class="txt"><p class="t">moi-même ce dont parlait l’ouvrage : une église, un quatuor, la rivalité de François Ier et de Charles-Quint. Cette croyance survivait pendant quelques secondes à mon réveil ; elle ne choquait pas ma raison,</p></div><span class="no">4</span></section>
+<section class="page" id="p5"><div class="txt"><p class="t">mais pesait comme des écailles sur mes yeux et les empêchait de se rendre compte que le bougeoir n’était pas allumé. Puis elle commençait à me devenir inintelligible, comme après la métempsycose les</p></div><span class="no">5</span></section>
+<section class="page" id="p6"><div class="txt"><p class="t">pensées d’une existence antérieure ; le sujet du livre se détachait de moi, j’étais libre de m’y appliquer ou non ; aussitôt je recouvrais la vue et j’étais bien étonné de trouver autour de moi une obscurité, douce et</p></div><span class="no">6</span></section>
+<section class="page" id="p7"><div class="txt"><p class="t">reposante pour mes yeux, mais peut-être plus encore pour mon esprit, à qui elle apparaissait comme une chose sans cause, incompréhensible, comme une chose vraiment obscure. Je me demandais quelle</p></div><span class="no">7</span></section>
+<section class="page" id="p8"><div class="txt"><p class="t">heure il pouvait être ; j’entendais le sifflement des trains qui, plus ou moins éloigné, comme le chant d’un oiseau dans une forêt, relevant les distances, me décrivait l’étendue de la campagne déserte où le</p></div><span class="no">8</span></section>
+<section class="page" id="p9"><div class="txt"><p class="t">voyageur se hâte vers la station prochaine ; et le petit chemin qu’il suit va être gravé dans son souvenir par l’excitation qu’il doit à des lieux nouveaux, à des actes inaccoutumés, à la causerie récente et aux adieux sous la</p></div><span class="no">9</span></section>
+<section class="page last" id="p10"><div class="txt"><p class="t">lampe étrangère qui le suivent encore dans le silence de la nuit, à la douceur prochaine du retour.</p></div><span class="no">10</span></section>
+</main>
+<footer>Texte de 1913, domaine public.</footer>
+</body></html>
